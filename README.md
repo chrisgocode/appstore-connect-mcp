@@ -6,9 +6,6 @@ Manage your iOS, macOS, tvOS and visionOS apps in App Store Connect from Claude,
 
 You need [Node.js](https://nodejs.org) 20 or later.
 
-> [!NOTE]
-> The package is not on npm yet. Until it is, [run it from a checkout](#development).
-
 ### 1. Get an API key
 
 1. In App Store Connect, open [Users and Access > Integrations](https://appstoreconnect.apple.com/access/integrations/api) and create a **Team Key**. The App Manager role covers everyday work; sales reports need Admin, Finance or Sales.
