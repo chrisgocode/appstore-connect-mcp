@@ -1,0 +1,47 @@
+{
+  "name": "@chrisgocode/appstore-connect-mcp",
+  "version": "3.0.0",
+  "description": "Apple App Store Connect MCP server for Claude, Codex, Cursor and other AI assistants",
+  "type": "module",
+  "bin": {
+    "appstore-connect-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist/index.js",
+    "operations.json"
+  ],
+  "license": "MIT",
+  "author": "Ryan Aker",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chrisgocode/appstore-connect-mcp.git"
+  },
+  "homepage": "https://github.com/chrisgocode/appstore-connect-mcp#readme",
+  "bugs": "https://github.com/chrisgocode/appstore-connect-mcp/issues",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apple",
+    "app-store-connect",
+    "ios",
+    "testflight"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc && npm run bundle",
+    "start": "node dist/index.js",
+    "generate": "node scripts/generate-operations.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "bundle": "esbuild src/index.ts --bundle --platform=node --format=esm --target=node20 --outfile=dist/index.js --allow-overwrite --log-level=warning --banner:js=\"import { createRequire } from 'node:module'; const require = createRequire(import.meta.url);\"",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.5",
+    "@types/node": "^20.11.24",
+    "dotenv": "^16.4.5",
+    "esbuild": "^0.25.9",
+    "typescript": "^5.6.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
