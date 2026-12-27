@@ -11,7 +11,7 @@
     "operations.json"
   ],
   "license": "MIT",
-  "author": "Ryan Aker",
+  "author": "Christian (https://github.com/chrisgocode)",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/chrisgocode/appstore-connect-mcp.git"
